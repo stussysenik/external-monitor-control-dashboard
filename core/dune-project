@@ -1,0 +1,8 @@
+(lang dune 3.8)
+(name monitor_control_core)
+(version 0.1.0)
+
+(package
+ (name monitor_control_core)
+ (synopsis "Core monitor control algorithms and state management for external DDC/CI monitors")
+ (description "OCaml core logic for the external monitor control dashboard. Provides brightness control algorithms, VCP protocol handling, and monitor lifecycle state management."))

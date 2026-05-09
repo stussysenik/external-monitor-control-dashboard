@@ -1,0 +1,19 @@
+; dune — OCaml core library build configuration
+;
+; Builds libmonitor_control_core with pure OCaml algorithms:
+;   vcp.ml          — VCP protocol type definitions
+;   brightness.ml   — Brightness algorithms, transitions, presets
+;   state_machine.ml — Monitor lifecycle state management
+
+(library
+ (name monitor_control_core)
+ (public_name monitor_control_core)
+ (wrapped false)
+ (modules vcp brightness state_machine)
+ (modes native))
+
+; Test binary — validates core algorithms
+(executable
+ (name test_core)
+ (modules test_core)
+ (libraries monitor_control_core))

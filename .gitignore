@@ -1,0 +1,27 @@
+# Build artifacts
+build/
+_build/
+
+# OCaml
+*.cmi
+*.cmo
+*.cmx
+*.o
+*.a
+*.so
+_setup
+_build
+
+# Nim
+nimcache/
+*.exe
+
+# macOS
+.DS_Store
+*.app
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
